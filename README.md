@@ -25,14 +25,6 @@ Data flows in one direction - from parent components to child components through
 - **State**: Internal component data that can change over time
 - **Hooks**: Functions that let you use state and lifecycle features in functional components
 
-## Getting Started
-This repository contains examples and projects to help you learn React from the ground up, starting with static pages and progressing to more complex applications.
-
-## Project Structure
-```
-01 Static pages/    # Basic React setup with static content
-```
-
 ## Why React?
 - **Popularity**: Large community and ecosystem
 - **Performance**: Efficient virtual DOM updates
