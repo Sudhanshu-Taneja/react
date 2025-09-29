@@ -31,3 +31,9 @@ Data flows in one direction - from parent components to child components through
 - **Flexibility**: Can be used for web, mobile (React Native), and desktop apps
 - **Developer Experience**: Great tooling and debugging capabilities
 - **Job Market**: High demand for React developers
+
+## React Components
+It is a function that returns react elements. React element is the react version of an html element.
+
+## Fragment
+Fragments provide a way to group multiple elements returned by a component without adding an extra node to the DOM. It can be used by just using empty angulary brackets ("< > </>").

@@ -1,0 +1,71 @@
+* {
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    background-color: #27292c;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-image: url(../public/react.svg);
+    background-repeat: no-repeat;
+    background-position: calc(100% + 250px) center;
+    background-size: 500px;
+    overflow-x: hidden;
+}
+
+#root {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header{
+    height: 90px;
+    background-color: black;
+    padding: 20px 15px;
+}
+nav {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+nav > img {
+    height: 40px;
+}
+
+nav > span {
+    color: #00bfff;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+main {
+    padding: 20px 15px;
+    font-size: larger;
+    flex: 1;
+}
+
+.main-list {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+.main-list > li {
+    margin-bottom: 10px;
+    margin-left: 20px;
+}
+
+.main-list > li::marker {
+    color: #00bfff;
+}
+
+footer {
+    text-align: center;
+    border-top: 1px solid white;
+    margin-top: auto;
+    padding: 15px;
+}
